@@ -8,7 +8,7 @@ e as anotações do que aprendi e onde travei.
 
 ## Ambiente
 
-- Banco: PostgreSQL hospedado no Render
+- Banco: PostgreSQL hospedado no Neon (plano gratuito)
 - Ferramenta: DBeaver
 - Tabelas: categorias, produtos, clientes, pedidos, itens_pedido, pagamentos e avaliacoes
 - Dados: e-commerce fictício, gerado com apoio de IA seguindo o modelo de tabelas da trilha
